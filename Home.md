@@ -29,3 +29,6 @@
 [習題2](homework02.md)
 
 [習題3](homework03.md)
+
+## 期中作業
+[期中](midwork.md)
