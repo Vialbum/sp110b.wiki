@@ -2,7 +2,7 @@
 
 | 週次/筆記連結 | 日期2022年 | 課程連結 | 標題 | 
 | :---: | ---: | --- | :---: |
-| [第一週](week1.md) | 2月16日 | [課程直播](https://www.youtube.com/watch?v=uscqVUP-9uM) |  |
+| [第一週](week1.md) | 2月16日 | [課程直播](https://www.youtube.com/watch?v=uscqVUP-9uM) | 環境設定 |
 | [第二週](week2.md) | 2月23日  | [課程直播](https://www.facebook.com/814251892/videos/2738410292969713/) | 理論投影片講解 |
 | [第三週](week3.md) | 3月2日 | [課程直播P1](https://www.facebook.com/ccckmit/videos/1347278672449923)  [課程直播P2](https://www.facebook.com/ccckmit/videos/377932067098155) | 編譯器 |
 | [第四週](week4.md) | 3月9日 | [課程直播](https://www.facebook.com/ccckmit/videos/373912137615983) | 編譯器 2 |
