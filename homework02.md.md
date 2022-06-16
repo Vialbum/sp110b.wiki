@@ -52,7 +52,7 @@ int compile(int fd) {
 }
 ```
 
-輸出結果
+## 輸出結果
 ```
 ./c6.exe dowhile.c
 11
