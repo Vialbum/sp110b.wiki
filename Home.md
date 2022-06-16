@@ -1,5 +1,7 @@
 # 系統程式
 
+## 課程
+
 | 週次/筆記連結 | 日期2022年 | 課程連結 | 標題 | 
 | :---: | ---: | --- | :---: |
 | [第一週](week1.md) | 2月16日 | [課程直播](https://www.youtube.com/watch?v=uscqVUP-9uM) | 環境設定 |
@@ -20,3 +22,8 @@
 | [第十六週](week16.md) | 6月1日 | [課程直播](https://www.facebook.com/ccckmit/videos/436508617807596)　| mini-riscv-os |
 | [第十七週](week17.md) | 6月8日 | [課程直播](https://www.facebook.com/ccckmit/videos/773233214058570) | xv6 作業系統 |
 | 第十八週 | 6月15日 | [課程直播](https://www.facebook.com/ccckmit/videos/1167570460456806) | xv6 作業系統 |
+
+## 平時小作業
+[習題1](homework01.md)
+[習題2](homework02.md)
+[習題3](homework03.md)
