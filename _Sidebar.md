@@ -14,6 +14,6 @@
 * [第十五週](week15.md)
 * [第十六週](week16.md)
 * [第十七週](week17.md)
-* [習題一](homework1.md)
-* [習題二](homework2.md)
+* [習題一](homework01.md)
+* [習題二](homework02.md)
 * [期中](midwork.md)
