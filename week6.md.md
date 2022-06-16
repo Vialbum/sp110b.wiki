@@ -144,4 +144,37 @@ _main:
     .ident    "GCC: (tdm-1) 5.1.0"
 ```
 
+https://codingnote.cc/zh-tw/p/116157/
 
+# 組合語言STACK概念
+![](https://cdn.discordapp.com/attachments/414753930711531522/987063846910955620/unknown.png)
+
+```lesq (x, y, int k), x```: x = x+k*y
+
+# 內嵌式組合語言
+https://ithelp.ithome.com.tw/articles/10213500
+
+在作業系統啟動時，往往會需要組合語言，有時候組合語言只需要一點點，所以就把他內嵌在C裡面了，Linux Core 有很多這樣的寫法
+
+inline.c
+```
+#include <stdio.h>
+#include <stdint.h>
+
+int main(int argc, char **argv)
+{
+    int32_t var1=10, var2=20, sum = 0;
+    asm volatile ("addl %%ebx,%%eax;"
+                 : "=a" (sum)              /* output: sum = EAX */
+                 : "a" (var1), "b" (var2)  /* inputs: EAX = var1, EBX = var2 */
+    );
+    printf("sum = %d\n", sum);
+    return 0;
+}
+```
+# objdump
+objdump 可以把目的檔反組譯，讓我們可以知道機器碼對應的組合語言
+```
+gcc -O3 -c add.c -o add  // 最小化程式碼
+objdump -d add
+```
