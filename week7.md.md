@@ -13,7 +13,7 @@ yum install libblas-devel  // 對矩陣處理
 yum install sqlite-devel  // 使用資料庫
 ```
 
-``` ```可以使用yum search 指令查找相關套件
+` 可以使用yum search 指令查找相關套件
 
 如果使用MSYS2 安裝，使用```pacman -S libgsl-dev```
 
