@@ -1,8 +1,11 @@
 # 語法理論
 * 高階語言的核心式 " 語法理論 "
     利用生成規則 BNF、EBNF描述程式的語法，生成的是一顆樹
+
     對語法樹進行 編譯 或是 解譯(直譯) 的動作，編譯比直譯還要快
+
     詞彙層次: 使用正規表達式(RE: Regular Expression)
+
     語句層次: 使用Context-free Grammar(CFG)
 ![](https://cdn.discordapp.com/attachments/414753930711531522/987056091420569672/unknown.png)
 * 宣告變數有給初始值放在data段
