@@ -120,7 +120,7 @@ println 將指定對象輸出
 (println '(hello world))  ; prints "(hello world)"
 ```
 
-##定義(define)
+## 定義(define)
 
 MiniLisp 支持變量和函數。它們可以使用來定義define。
 ```
